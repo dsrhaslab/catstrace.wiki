@@ -54,6 +54,3 @@
   </details>
 </ul>
 </details>
-
-
----
