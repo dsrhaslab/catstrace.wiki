@@ -3,6 +3,8 @@
 <details open>
 <summary>Connect event</summary>
 
+Example of a `connect` (ID = 11) event issued on host `cloud126.cluster.lsd.di.uminho.pt`. The connect request was issued from IP address `127.0.0.1` with port number `39342` to IP address `142.250.200.132` with port number `80`.
+
 ```
 {
     "timestamp": 49072346343,
@@ -26,6 +28,8 @@
 <details open>
 <summary>Accept event</summary>
 
+Example of a `accept` (ID = 12) event issued on host `cloud126.cluster.lsd.di.uminho.pt`. The accept request was issued from IP address `192.168.112.128` with port number `49638` to IP address `192.168.112.126` with port number `5000`.
+
 ```
 {
     "timestamp": 50015878097,
@@ -48,6 +52,8 @@
 
 <details open>
 <summary>Send event</summary>
+
+Example of a `send` (ID = 8) event issued on host `cloud126.cluster.lsd.di.uminho.pt`. A message with `141` bytes was sent from IP address `192.168.112.126` with port number `57762` to IP address `142.250.200.132` with port number `80`. The field `data.signature` contains the signature of the message sent.
 
 ```
 {
@@ -87,36 +93,27 @@
 <details open>
 <summary>Receive event</summary>
 
+Example of a `receive` (ID = 9) event issued on host `cloud126.cluster.lsd.di.uminho.pt`. A message with the content `"ola\n"` was sent from IP address `192.168.112.128`with port number `49644` to IP address `192.168.112.126` with port number `5000`.
+
 ```
 {
-    "timestamp": 49072562359,
+    "timestamp": 57458224194,
     "type": 9,
-    "thread": "18472@cloud126.cluster.lsd.di.uminho.pt",
-    "pid": 18472,
-    "socket": "142.250.200.132:80-192.168.112.126:57762",
+    "thread": "19636@cloud126.cluster.lsd.di.uminho.pt",
+    "pid": 19636,
+    "socket": "192.168.112.126:5000-192.168.112.128:49644",
     "socket_type": "TCP",
-    "src": "142.250.200.132",
-    "src_port": 80,
+    "src": "192.168.112.128",
+    "src_port": 49644,
     "dst": "192.168.112.126",
-    "dst_port": 57762,
-    "size": 112,
-    "returned_value": 112,
+    "dst_port": 5000,
+    "size": 16384,
+    "returned_value": 4,
     "data":
     {
         "host": "cloud126.cluster.lsd.di.uminho.pt",
-        "signature":
-        [
-            14374578411108713,
-            292765390149997038,
-            158360831653876986,
-            188346531915934057,
-            715521149577060291,
-            192470080849063358,
-            83214384300320108,
-            608475454068618424,
-            527493055563918489,
-            50762178556435011
-        ]
+        "msg": "ola\n",
+        "msg_len": 4
     }
 }
 ```
@@ -126,6 +123,8 @@
 
 <details open>
 <summary>Open event</summary>
+
+Example of a `open` (ID = 23) event issued on host `cloud126.cluster.lsd.di.uminho.pt`. The request openned a file with the descriptor `4` and path `/tmp/index.html`.
 
 ```
 {
@@ -145,6 +144,8 @@
 
 <details open>
 <summary>Write event</summary>
+
+Example of a `write` (ID = 21) event issued on host `cloud126.cluster.lsd.di.uminho.pt`. The request wrote `8192` bytes to a file with the descriptor `4` and path `/tmp/index.html`. The field `data.signature` contains the signature of the content written.
 
 ```
 {
@@ -179,6 +180,8 @@
 
 <details open>
 <summary>Read event</summary>
+
+Example of a `read` (ID = 22) event issued on host `cloud126.cluster.lsd.di.uminho.pt`. The request read `784` bytes from the file with the descriptor `3` and path `/usr/lib/x86_64-linux-gnu/libc-2.31.so`. The field `data.signature` contains the signature of the content read.
 
 ```
 {
