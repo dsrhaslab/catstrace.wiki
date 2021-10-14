@@ -1,7 +1,7 @@
 # Strace configurations
 
 CatStrace runs the Strace command to capture the following system calls:
-open* , openat
+* open , openat
 * read, pread64
 * write, pwrite64
 * accept, accept4
