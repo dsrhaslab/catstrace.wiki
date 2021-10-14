@@ -5,5 +5,5 @@
 
 # Installation
 
-1. Run `apt-get install strace` to install Strace
-2. Run `pip3 install -e .` to install it locally and to make CatStrace available globally.
+1. Run `sudo apt-get install strace` to install Strace
+2. Run `sudo pip3 install -e .` to install it locally and to make CatStrace available globally.
